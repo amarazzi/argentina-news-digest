@@ -1,19 +1,11 @@
 {
   "events": [
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "atenci",
-        "bancar",
-        "bancos",
-        "catt",
-        "cgt",
-        "diciem",
-        "lunes",
-        "paro",
-        "sera",
-        "suman",
-        "transp"
+        "cerrar",
+        "convie",
+        "puerta"
       ],
       "facts": [],
       "id": "f52fdabe4ce5",
@@ -36,30 +28,30 @@
       "summary": "Volc\u00f3 una lancha en Laguna del Monte: tres pescadores y su gu\u00eda murieron, buscan a una persona desaparecida"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "martin",
-        "menem",
-        "reeleg",
-        "vuelta"
+        "bander",
+        "defend",
+        "diputa",
+        "excomb",
+        "malvin",
+        "reinou",
+        "rompio"
       ],
       "facts": [],
       "id": "cf599f72e278",
       "summary": "A pesar de la desaceleraci\u00f3n, la Argentina sigue siendo el segundo pa\u00eds con mayor inflaci\u00f3n de la regi\u00f3n"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "benefi",
         "buscan",
-        "cordob",
-        "desayu",
-        "gratis",
-        "otros",
+        "mejore",
         "postul",
-        "requis",
-        "vivir",
-        "volunt"
+        "profes",
+        "provin",
+        "sueldo",
+        "vacant"
       ],
       "facts": [
         "proceso"
@@ -68,33 +60,24 @@
       "summary": "Justicia. Causa Amia: el juez sum\u00f3 un nuevo acusado para que sea sometido a juicio en ausencia"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "alerta",
-        "amaril",
-        "caba",
-        "estas",
-        "lluvia",
-        "locali",
-        "rafaga",
-        "regres",
-        "todas",
-        "tormen",
-        "viento"
+        "diciem",
+        "vierne"
       ],
       "facts": [],
       "id": "61726d859197",
       "summary": "El Gobierno envi\u00f3 al Congreso el proyecto que endurece las penas por explotaci\u00f3n de recursos de Malvinas y Milei pidi\u00f3 su \"pronta sanci\u00f3n\""
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "101",
+        "amenaz",
         "avenge",
-        "debut",
+        "critic",
         "doomsd",
-        "intern",
-        "supero"
+        "filme",
+        "implac"
       ],
       "facts": [],
       "id": "ce78a2f26d40",
@@ -173,11 +156,19 @@
       "summary": "Emergencia en un vuelo de Flydubai en el que viajaban israel\u00edes: un piloto intent\u00f3 estrellar el avi\u00f3n y los pasajeros lo evitaron"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
+        "000",
+        "agua",
+        "cuenta",
+        "diciem",
+        "dispar",
+        "gas",
         "inflac",
-        "mayori",
-        "noviem"
+        "javier",
+        "luz",
+        "tarifa",
+        "transp"
       ],
       "facts": [
         "despidio",
@@ -289,17 +280,17 @@
       "summary": "Justicia argentina avanza hacia un Derecho Ambiental que busca compatibilizar la protecci\u00f3n del medioambiente con el desarrollo econ\u00f3mico"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-18",
       "topic": [
         "demand",
-        "design",
-        "herede",
-        "idolo",
-        "indio",
-        "justic",
-        "marcas",
-        "pasa",
-        "solari"
+        "desmin",
+        "exdt",
+        "falso",
+        "fumar",
+        "marihu",
+        "medio",
+        "recono",
+        "taller"
       ],
       "facts": [],
       "id": "2d660fb22f1b",
@@ -321,48 +312,52 @@
       "summary": "Patricia Bullrich volvi\u00f3 a diferenciarse de Milei y cuestion\u00f3 sus ataques a la prensa: \"Cruz\u00f3 un l\u00edmite\""
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "000",
-        "250",
-        "acumul",
-        "caida",
-        "empres",
-        "meses",
-        "trabaj"
+        "compra",
+        "cordil",
+        "desper",
+        "estanc",
+        "justic",
+        "media",
+        "puso",
+        "sospec",
+        "termin"
       ],
       "facts": [],
       "id": "99f1ab637b82",
       "summary": "Esc\u00e1ndalo en las elecciones en Brasil: ordenaron la detenci\u00f3n de un funcionario de una ciudad gobernada por un aliado de Bolsonaro por recortar servicios de colectivos"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-18",
       "topic": [
-        "actual",
-        "billet",
+        "caba",
         "cambia",
-        "decada",
-        "despue",
-        "euro",
+        "descue",
+        "miba",
+        "multas",
+        "notifi",
         "nuevos",
-        "pasara",
-        "seran"
+        "plazos"
       ],
       "facts": [],
       "id": "551234eea653",
       "summary": "Javier Milei demora el reconocimiento del triunfo de Lula da Silva en el balotaje y crece la tensi\u00f3n con Brasil"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "canoas",
-        "carros",
-        "formos",
-        "inunda",
-        "perten",
-        "rescat",
-        "usan",
-        "vecino"
+        "compos",
+        "cordob",
+        "intens",
+        "julian",
+        "llega",
+        "maestr",
+        "musico",
+        "peralt",
+        "semina",
+        "tango",
+        "tres"
       ],
       "facts": [
         "aprobo"
@@ -371,17 +366,20 @@
       "summary": "El Gobierno y el FMI alcanzaron un acuerdo que abre la posibilidad de un nuevo desembolso por u$s900 millones"
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-18",
       "topic": [
-        "1939",
-        "afd",
         "aleman",
-        "filoso",
-        "nazis",
-        "partid",
-        "philip",
-        "radica",
-        "ruch"
+        "cortar",
+        "doming",
+        "mal",
+        "mexico",
+        "multar",
+        "normal",
+        "pasto",
+        "podria",
+        "taladr",
+        "usar",
+        "visto"
       ],
       "facts": [
         "aprobo"
@@ -406,16 +404,15 @@
       "summary": "Binance anunci\u00f3 la cobertura del 90% de sus u$s6.300 millones robados"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "2022",
-        "ascien",
-        "censo",
-        "comuna",
+        "abre",
+        "agua",
         "cordob",
-        "diez",
-        "legisl",
-        "munici"
+        "munici",
+        "pileta",
+        "tempor",
+        "verano"
       ],
       "facts": [
         "echo",
@@ -425,84 +422,67 @@
       "summary": "Boca le gan\u00f3 1-0 a River en un Supercl\u00e1sico caliente por las expulsiones de Lucas Mart\u00ednez Quarta y Gonzalo Montiel"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "acuerd",
-        "balanc",
-        "destac",
-        "g20",
-        "hizo",
-        "proyec",
-        "termin",
-        "trump"
+        "cerime",
+        "dialog",
+        "fernan",
+        "filtra",
+        "matar",
+        "paz",
+        "polici",
+        "rodrig",
+        "sugiri"
       ],
       "facts": [],
       "id": "39d226ccc37a",
       "summary": "La econom\u00eda argentina crecer\u00eda apenas un 1% en 2026 y advierten por una posible recesi\u00f3n"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
         "boca",
-        "contra",
-        "juveni",
-        "llegan",
+        "cerrar",
+        "falta",
+        "galarz",
         "mercad",
         "pases",
-        "renova"
+        "pavon",
+        "taller"
       ],
       "facts": [],
       "id": "ef5204abd116",
       "summary": "\u00bfComida en mal estado? Alerta en Ezeiza: al menos 15 turistas extranjeros llegaron con s\u00edntomas de intoxicaci\u00f3n en vuelos desde Ushuaia"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "000",
-        "apunta",
-        "audi",
-        "dolare",
-        "entrad",
-        "hibrid",
-        "llega",
-        "marca",
-        "puerta"
+        "digita",
+        "factur",
+        "gracia",
+        "mexico",
+        "negoci",
+        "novedo",
+        "padre",
+        "taller",
+        "trabaj"
       ],
       "facts": [],
       "id": "d58cb6c88377",
       "summary": "Juicio por YPF: quince estados de EEUU pidieron a la Corte Suprema revisar el fallo favorable a la Argentina"
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-18",
       "topic": [
-        "aceite",
-        "comple",
-        "firme",
-        "giraso",
-        "granos",
-        "molien",
-        "record",
-        "soja",
-        "sostie"
-      ],
-      "facts": [],
-      "id": "82de9830198c",
-      "summary": "Cristina Kirchner apuesta por una derrota de Trump y aspira a ser candidata en 2027 para competir con Milei"
-    },
-    {
-      "date": "2026-12-17",
-      "topic": [
-        "casi",
-        "causas",
+        "allano",
+        "causa",
+        "clorin",
         "corrup",
-        "demora",
-        "expedi",
-        "federa",
-        "juicio",
+        "inunda",
         "justic",
-        "llega",
-        "radiog",
-        "solo"
+        "mientr",
+        "munici",
+        "sufre"
       ],
       "facts": [
         "gano"
@@ -511,13 +491,14 @@
       "summary": "Resultados de las 'midterms' en EE.UU.: el mapa de qui\u00e9n gana las elecciones en cada estado"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
         "atras",
         "centro",
         "estadi",
         "partid",
-        "plante"
+        "plante",
+        "serbia"
       ],
       "facts": [],
       "id": "051562a6628e",
@@ -539,18 +520,18 @@
       "summary": "Qui\u00e9n era Jes\u00fas de Miguel, el futbolista del Tenerife que muri\u00f3 tras un choque con el arquero Jes\u00fas Owono durante un partido"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "000",
-        "despli",
-        "efecti",
-        "exteri",
-        "islas",
-        "malvin",
+        "cuba",
+        "donald",
+        "eeuu",
+        "evalua",
+        "interv",
         "milita",
-        "navida",
-        "operac",
-        "reinou"
+        "planes",
+        "posibl",
+        "sabe",
+        "trump"
       ],
       "facts": [
         "gano",
@@ -561,16 +542,18 @@
       "summary": "Elecciones de medio t\u00e9rmino en Estados Unidos 2026: 5 claves de la victoria dem\u00f3crata y qu\u00e9 puede cambiar para Trump y Argentina"
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-18",
       "topic": [
-        "apoyar",
-        "automo",
-        "chinos",
-        "convoc",
-        "ley",
-        "otras",
-        "pekin",
-        "vehicu"
+        "auto",
+        "bloque",
+        "encont",
+        "estaci",
+        "garage",
+        "pinto",
+        "prohib",
+        "quilme",
+        "simbol",
+        "vidrio"
       ],
       "facts": [
         "asumio",
@@ -584,18 +567,17 @@
       "summary": "Crisis pol\u00edtica en Paraguay: el Congreso destituy\u00f3 a Santiago Pe\u00f1a por unanimidad y la Justicia orden\u00f3 su detenci\u00f3n"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "alejan",
-        "altvio",
-        "asocia",
-        "ilicit",
-        "juicio",
-        "juzgad",
-        "llegar",
-        "mercad",
-        "queria",
-        "subjef"
+        "alcanz",
+        "andrea",
+        "choco",
+        "drama",
+        "hospit",
+        "persig",
+        "rincon",
+        "termin",
+        "violen"
       ],
       "facts": [
         "perdio"
@@ -604,16 +586,18 @@
       "summary": "La inflaci\u00f3n en CABA se aceler\u00f3 al 1,9% en octubre impulsada por vivienda, alimentos y precios estacionales"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-18",
       "topic": [
-        "aplica",
+        "auto",
         "camion",
-        "chilen",
-        "imprud",
-        "maniob",
-        "mendoc",
-        "multa",
-        "ruta"
+        "choque",
+        "graves",
+        "hay",
+        "herido",
+        "muerto",
+        "negro",
+        "rio",
+        "tragic"
       ],
       "facts": [
         "echo",
@@ -623,15 +607,16 @@
       "summary": "Donald Trump nombr\u00f3 a Stephen Miller como jefe de Gabinete tras la derrota: \"Halc\u00f3n contra la inmigraci\u00f3n\""
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-18",
       "topic": [
-        "brasil",
-        "comand",
+        "cancil",
+        "clan",
         "declar",
-        "organi",
-        "pcc",
-        "terror",
-        "vermel"
+        "golfo",
+        "marque",
+        "respal",
+        "segund",
+        "terror"
       ],
       "facts": [
         "gano",
@@ -641,10 +626,15 @@
       "summary": "Muri\u00f3 el cineasta chileno Sebasti\u00e1n Lelio, ganador de un Oscar por 'Una mujer fant\u00e1stica'"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
         "2027",
-        "enero"
+        "arca",
+        "contro",
+        "enero",
+        "montos",
+        "revisi",
+        "transf"
       ],
       "facts": [
         "condenaron",
@@ -656,16 +646,15 @@
       "summary": "Le\u00f3n XIV EN VIVO: el Papa contin\u00faa su recorrido por Uruguay mientras la Argentina cuenta las horas para recibirlo"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "afa",
-        "boster",
-        "chiqui",
-        "juan",
-        "relaci",
-        "riquel",
-        "roman",
-        "tapia"
+        "avione",
+        "combat",
+        "demora",
+        "eeuu",
+        "recibe",
+        "taiwan",
+        "tres"
       ],
       "facts": [
         "gano"
@@ -674,36 +663,29 @@
       "summary": "Boca es campe\u00f3n de la Tabla Anual tras un gol ag\u00f3nico de Enner Valencia"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "100",
-        "correr",
-        "figura",
-        "impact",
-        "llanos",
-        "metros",
-        "mundia",
-        "pumas",
-        "quedo",
-        "record",
-        "sorpre",
-        "tiempo"
+        "anual",
+        "evalua",
+        "fijan",
+        "invers",
+        "proyec",
+        "public",
+        "tasa"
       ],
       "facts": [],
       "id": "b491b1d69b5d",
       "summary": "Franco Colapinto busca ajustar su Alpine antes de la clasificaci\u00f3n del GP de Brasil: horario y d\u00f3nde ver en vivo"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-18",
       "topic": [
-        "3000",
-        "aprove",
+        "acceda",
+        "cordob",
         "descue",
-        "lanza",
-        "oferta",
+        "inmobi",
         "produc",
-        "recono",
-        "superm"
+        "rural"
       ],
       "facts": [
         "detenido",
@@ -714,14 +696,24 @@
       "summary": "El Obelisco se ilumin\u00f3 con la imagen del papa Le\u00f3n XIV durante su primera noche en la Argentina: las mejores fotos"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "empres",
-        "estudi",
-        "exito",
-        "harvar",
+        "amon",
+        "despla",
+        "elena",
+        "eras",
+        "frase",
+        "infant",
+        "letizi",
+        "monarq",
+        "plebey",
+        "pobre",
+        "reina",
         "revela",
-        "secret"
+        "ruben",
+        "salvo",
+        "sufrio",
+        "zarzue"
       ],
       "facts": [],
       "id": "044706fc486e",
@@ -799,18 +791,11 @@
       "summary": "Argentina volvi\u00f3 a quedar en el segundo puesto de pa\u00edses con mayor inflaci\u00f3n de Latinoam\u00e9rica"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
         "aysa",
-        "conclu",
-        "deuda",
-        "pagar",
-        "privat",
-        "recibe",
-        "s340",
-        "tesoro",
-        "usara",
-        "vencim"
+        "intima",
+        "privat"
       ],
       "facts": [],
       "id": "1658e17e392b",
@@ -865,15 +850,18 @@
       "summary": "Dos aviones chocan en un cruce de pista en el aeropuerto de Miami: se produce un d\u00eda despu\u00e9s de la suspensi\u00f3n de vuelos en todo EE.UU."
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "aguina",
-        "import",
-        "invert",
-        "necesi",
-        "plata",
-        "plazo",
-        "vas"
+        "alguno",
+        "estos",
+        "impedi",
+        "justic",
+        "orden",
+        "pasapo",
+        "podra",
+        "rechaz",
+        "renape",
+        "tengan"
       ],
       "facts": [
         "lanzo"
@@ -882,43 +870,46 @@
       "summary": "Presupuesto 2027 de CABA: el PRO negocia cambios con La Libertad Avanza, que reclama m\u00e1s ajuste y baja de impuestos"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "actual",
-        "casi",
+        "berrin",
+        "cfk",
         "fallo",
-        "habere",
-        "jubila",
+        "feinma",
+        "hizo",
         "judici",
-        "mar",
-        "ordeno",
-        "plata"
+        "vivo"
       ],
       "facts": [],
       "id": "25e312524019",
       "summary": "El super\u00e1vit primario alcanz\u00f3 $1,9 billones en octubre y acumul\u00f3 1,4% del PBI, en l\u00ednea con la meta del FMI"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "2027",
-        "apuest",
-        "automo",
-        "indust",
-        "noveda",
-        "otra",
-        "prepar",
-        "profun"
+        "2026",
+        "belgra",
+        "campeo",
+        "juega",
+        "juegan",
+        "partid",
+        "river",
+        "trofeo",
+        "ver"
       ],
       "facts": [],
       "id": "9988ed8780bd",
       "summary": "Javier Milei anunci\u00f3 que LEGO abrir\u00e1 su primera tienda oficial en la Argentina: d\u00f3nde estar\u00e1 y qu\u00e9 se sabe hasta ahora"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
+        "calida",
+        "claras",
+        "democr",
         "electo",
-        "reform"
+        "reform",
+        "reglas"
       ],
       "facts": [
         "aprobo",
@@ -943,15 +934,14 @@
       "summary": "Subi\u00f3 el d\u00f3lar en Argentina: el blue lleg\u00f3 a $1.600 y el riesgo pa\u00eds super\u00f3 los 850 puntos"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
+        "cierre",
         "javier",
-        "latino",
-        "lidera",
-        "lista",
-        "posici",
-        "quedo",
-        "rankin"
+        "politi",
+        "power",
+        "rankin",
+        "redond"
       ],
       "facts": [
         "lanzo"
@@ -988,7 +978,7 @@
       "summary": "Jefe del Pent\u00e1gono anuncia acuerdo de cooperaci\u00f3n militar con Venezuela"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-18",
       "topic": [
         "arsat",
         "banda",
@@ -1006,32 +996,35 @@
       "summary": "Fracaso libertario: por falta de quorum se cay\u00f3 la sesi\u00f3n en Diputados por la ley de Malvinas y la reforma del BCRA"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
         "amba",
-        "boleto",
-        "habili",
-        "lineas",
-        "pago",
+        "billet",
+        "contac",
+        "digita",
+        "nuevas",
+        "opcion",
+        "sube",
         "tarjet",
-        "todas",
-        "tren"
+        "tren",
+        "viajar",
+        "virtua"
       ],
       "facts": [],
       "id": "41d1767b74fc",
       "summary": "La Corte fren\u00f3 los aumentos libres de las prepagas y declar\u00f3 inconstitucionales dos art\u00edculos del DNU de Milei"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-18",
       "topic": [
-        "agusti",
-        "ataque",
-        "cuesti",
-        "invest",
+        "acto",
+        "artist",
+        "intele",
+        "partic",
+        "period",
         "respal",
         "salvia",
-        "uba",
-        "uca"
+        "univer"
       ],
       "facts": [
         "aprobo",
@@ -1074,33 +1067,39 @@
       "summary": "Ingresan fuertes tormentas este jueves 19 de noviembre: hay alerta amarilla por lluvias intensas, r\u00e1fagas de viento y posible ca\u00edda de granizo en San Luis"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-18",
       "topic": [
-        "500",
         "abre",
-        "consul",
-        "emplea",
-        "intern",
-        "labora",
+        "azucar",
+        "biocom",
+        "bioeta",
+        "impact",
+        "indust",
+        "ley",
+        "maiz",
+        "mercad",
         "oportu",
-        "sumara"
+        "previs",
+        "soja",
+        "tucuma"
       ],
       "facts": [],
       "id": "f76694e84728",
       "summary": "El riesgo pa\u00eds super\u00f3 los 1.000 puntos y los bonos de la deuda p\u00fablica caen m\u00e1s del 3%"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-18",
       "topic": [
-        "abrio",
         "bullri",
-        "came",
-        "canal",
-        "destac",
-        "dialog",
+        "comisi",
+        "debate",
+        "fernan",
+        "fondos",
+        "habili",
         "patric",
-        "reunio",
-        "teniam"
+        "reclam",
+        "rejal",
+        "rioja"
       ],
       "facts": [
         "lanzo"
@@ -1123,20 +1122,15 @@
       "summary": "Qu\u00e9 implica la suba del riesgo pa\u00eds por encima de los 1.000 puntos y c\u00f3mo impacta en la econom\u00eda argentina"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "aun",
-        "camara",
-        "civil",
-        "comerc",
-        "design",
-        "federa",
-        "fueron",
-        "insoli",
-        "jueces",
-        "jurame",
-        "les",
-        "tomo"
+        "caso",
+        "cree",
+        "cristi",
+        "justic",
+        "libra",
+        "nadie",
+        "razone"
       ],
       "facts": [
         "fallecidos"
@@ -1145,16 +1139,15 @@
       "summary": "Tragedia en Panamericana: tres personas murieron calcinadas tras un choque entre un auto y un colectivo"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "cristi",
+        "certif",
+        "domest",
         "emplea",
-        "gesto",
-        "hacia",
-        "reacci",
-        "ronald",
-        "seguri",
-        "trabaj"
+        "ingres",
+        "recibo",
+        "sirve",
+        "sueldo"
       ],
       "facts": [
         "gano"
@@ -1181,29 +1174,32 @@
       "summary": "M\u00e1ximo Kirchner asumi\u00f3 la presidencia del Congreso del PJ bonaerense"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "atleti",
-        "compli",
-        "indepe",
-        "mete",
-        "mineir",
-        "pelea",
-        "planes",
+        "campeo",
+        "cancha",
+        "misma",
+        "mismo",
+        "otro",
+        "rival",
         "river",
-        "taglia"
+        "trofeo"
       ],
       "facts": [],
       "id": "e14ea61a9d10",
       "summary": "El Financial Times advirti\u00f3 que la recesi\u00f3n y el riesgo electoral complican el financiamiento de la Argentina"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-18",
       "topic": [
-        "coment",
-        "latorr",
-        "predij",
-        "yanina"
+        "agrega",
+        "espiri",
+        "gemini",
+        "navide",
+        "noel",
+        "papa",
+        "suma",
+        "voz"
       ],
       "facts": [
         "gano"
@@ -1212,36 +1208,19 @@
       "summary": "River le gan\u00f3 3-1 a Lan\u00fas y se clasific\u00f3 a los cuartos de final del Torneo Clausura: se enfrentar\u00e1 a Instituto"
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-18",
       "topic": [
-        "chilen",
-        "golf",
-        "grillo",
-        "impusi",
-        "junior",
-        "open",
-        "pilar",
-        "rubio",
-        "samuel",
-        "trucco"
-      ],
-      "facts": [],
-      "id": "d3c8beaab4c6",
-      "summary": "La cumbre del clima de la ONU cerr\u00f3 sin acuerdos por fuertes diferencias en el uso de los combustibles f\u00f3siles"
-    },
-    {
-      "date": "2026-12-17",
-      "topic": [
-        "antirr",
-        "asisti",
-        "cordob",
-        "cuando",
+        "atraer",
         "diciem",
+        "dinero",
         "donde",
-        "gatos",
-        "gratui",
-        "perros",
-        "vacuna"
+        "durant",
+        "feng",
+        "jade",
+        "planta",
+        "poner",
+        "prospe",
+        "shui"
       ],
       "facts": [],
       "id": "0d0690c8cec7",
@@ -1307,15 +1286,15 @@
       "summary": "Una explosi\u00f3n provoc\u00f3 el incendio de un local de comidas durante los festejos por el aniversario de Ezpeleta: hay al menos siete heridos"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-18",
       "topic": [
-        "boleto",
-        "caba",
+        "caida",
         "colect",
-        "costar",
-        "diciem",
-        "pba",
-        "viajar"
+        "indemn",
+        "justic",
+        "ordeno",
+        "pasaje",
+        "sufrio"
       ],
       "facts": [
         "detenidos",
@@ -1325,11 +1304,19 @@
       "summary": "Arrestaron en Paraguay al hermano y la cu\u00f1ada del expresidente Santiago Pe\u00f1a por una causa de lavado de activos"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "atenas",
+        "camas",
+        "campus",
         "cuarto",
-        "rio"
+        "estudi",
+        "gratis",
+        "recupe",
+        "reside",
+        "rio",
+        "suman",
+        "univer",
+        "unrc"
       ],
       "facts": [],
       "id": "a6ac2c402c36",
@@ -1355,16 +1342,18 @@
       "summary": "Las confesiones del papa Francisco en su diario \u00edntimo: los encuentros con el diablo, una crisis espiritual y la queja por \u201calgunos argentinos\u201d"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-18",
       "topic": [
         "ataque",
-        "colomb",
-        "cuerda",
-        "esprie",
-        "estrat",
+        "buques",
+        "doscie",
+        "durant",
+        "estrec",
         "guerra",
-        "pone",
-        "total"
+        "medio",
+        "mercan",
+        "orient",
+        "ormuz"
       ],
       "facts": [],
       "id": "3af0d33150b1",
@@ -1410,12 +1399,18 @@
       "summary": "Diego Santilli brind\u00f3 su informe de gesti\u00f3n y defendi\u00f3 el rumbo en una semana clave: \"Milei est\u00e1 cambiando el pa\u00eds para siempre\""
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-18",
       "topic": [
-        "ascens",
-        "cipoll",
-        "define",
-        "olimpo"
+        "basque",
+        "desarr",
+        "hacien",
+        "histor",
+        "instit",
+        "liga",
+        "perfec",
+        "puntaj",
+        "sigue",
+        "triunf"
       ],
       "facts": [],
       "id": "8cd0481cb30c",
@@ -1454,33 +1449,33 @@
       "summary": "Luis Caputo explic\u00f3 c\u00f3mo espera pagar los vencimientos de deuda de enero y reiter\u00f3 que pidi\u00f3 a China usar parte del swap"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "advier",
-        "aereas",
-        "alerta",
-        "colaps",
-        "europa",
+        "becerr",
+        "equipo",
         "fiesta",
         "fin",
-        "lineas",
-        "migrac",
-        "puede",
-        "sistem"
+        "maria",
+        "mega",
+        "organi",
+        "premio"
       ],
       "facts": [],
       "id": "b3f13d42bed7",
       "summary": "Docentes universitarios realizan un paro por la Ley de Financiamiento y marchan en contra del Presupuesto 2027"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "canso",
+        "boca",
+        "confli",
         "cristi",
-        "improp",
-        "javier",
-        "perez",
-        "violen"
+        "fondo",
+        "medina",
+        "pasado",
+        "river",
+        "salida",
+        "sorpre"
       ],
       "facts": [],
       "id": "b6d46ef7c087",
@@ -1503,18 +1498,18 @@
       "summary": "Reforma electoral: qu\u00e9 senadores votaron a favor y cu\u00e1les en contra del proyecto que suspende las PASO"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "divers",
-        "evacua",
-        "fenome",
+        "azoto",
+        "chilen",
+        "ciudad",
+        "destro",
         "graves",
-        "inunda",
-        "locali",
-        "masiva",
-        "mision",
-        "nino",
-        "provoc"
+        "montt",
+        "provoc",
+        "puerto",
+        "tornad",
+        "violen"
       ],
       "facts": [
         "aprobo",
@@ -1524,12 +1519,15 @@
       "summary": "Explosiva auditor\u00eda de la AGN: el oro argentino est\u00e1 en Inglaterra y no se constat\u00f3 que su env\u00edo est\u00e9 asegurado"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "cordob",
-        "mostro",
-        "viajo",
-        "vicego",
+        "abiert",
+        "campan",
+        "frente",
+        "hacer",
+        "mil",
+        "suma",
+        "tiene",
         "victor",
         "villar"
       ],
@@ -1562,19 +1560,17 @@
       "summary": "El Presupuesto 2027 tuvo media sanci\u00f3n en Diputados y la oposici\u00f3n logr\u00f3 un mayor aumento para universidades, CONICET, INTI, INTA y SENASA"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "amid",
-        "arkans",
-        "bar",
-        "chief",
-        "cortes",
-        "escand",
-        "exam",
-        "fallou",
-        "justic",
-        "suspen",
-        "tamper"
+        "civil",
+        "codigo",
+        "comete",
+        "error",
+        "herenc",
+        "orden",
+        "parte",
+        "perder",
+        "podria"
       ],
       "facts": [
         "lanzo",
@@ -1584,18 +1580,16 @@
       "summary": "El Tribunal del Mar rechaz\u00f3 el pedido argentino para frenar la explotaci\u00f3n petrolera en Malvinas"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-18",
       "topic": [
-        "abuelo",
-        "cris",
+        "chaque",
+        "cosqui",
+        "costil",
         "cumple",
         "festej",
-        "gustav",
-        "morena",
-        "saludo",
-        "valent",
-        "yan",
-        "yankel"
+        "folklo",
+        "palave",
+        "torta"
       ],
       "facts": [
         "sanciono"
@@ -1604,15 +1598,17 @@
       "summary": "Malvinas: tras el fallo del Tribunal del Mar, el Gobierno va por nuevas sanciones contra cinco accionistas de una petrolera"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "alerta",
-        "amaril",
-        "amba",
-        "cuando",
-        "llegan",
+        "100",
+        "aproxi",
+        "corrie",
+        "diluvi",
+        "graniz",
         "lluvia",
-        "tiempo"
+        "rafaga",
+        "rayos",
+        "vierne"
       ],
       "facts": [],
       "id": "1ec1b6ca328f",
@@ -1634,17 +1630,17 @@
       "summary": "Boca le gan\u00f3 1-0 a Gimnasia en el alargue y enfrentar\u00e1 a Rosario Central en las semifinales del Torneo Clausura"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-18",
       "topic": [
-        "dejo",
-        "esto",
-        "largar",
+        "agroal",
+        "cosech",
+        "famili",
+        "gigant",
+        "insalv",
+        "llevar",
         "mundo",
-        "nunez",
-        "quiero",
-        "recorr",
-        "tiene",
-        "volunt"
+        "proble",
+        "tiene"
       ],
       "facts": [
         "detenida",
@@ -1669,18 +1665,18 @@
       "summary": "Caso Micaela Garc\u00eda: este lunes dictan la sentencia contra N\u00e9stor Pav\u00f3n, presunto coautor del femicidio"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "advert",
-        "arruab",
-        "boca",
-        "flores",
-        "juveni",
-        "leo",
-        "minita",
-        "redes",
-        "rodolf",
-        "social"
+        "adn",
+        "ciclo",
+        "escand",
+        "frases",
+        "histor",
+        "hitos",
+        "iconic",
+        "legran",
+        "marcar",
+        "mirtha"
       ],
       "facts": [
         "gano"
@@ -1689,13 +1685,14 @@
       "summary": "La bronca de Franco Colapinto por quedarse sin puntos en el GP de Qatar: \"Es muy dif\u00edcil cuando gan\u00e1s tiempo en la pista y lo perd\u00e9s en los boxes\""
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-18",
       "topic": [
-        "bbc",
-        "discur",
-        "donald",
-        "edicio",
-        "escand",
+        "apoyo",
+        "campan",
+        "electo",
+        "estado",
+        "financ",
+        "regres",
         "trump"
       ],
       "facts": [
@@ -1768,32 +1765,30 @@
       "summary": "Paciencia y persistencia: la recomendaci\u00f3n del titular del BID a Argentina para bajar la inflaci\u00f3n"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "alerta",
-        "ascasu",
-        "cayo",
-        "cordob",
-        "danos",
-        "graniz",
-        "import",
-        "naranj",
-        "tancac",
-        "villa"
+        "2026",
+        "2027",
+        "goldma",
+        "morgan",
+        "preven",
+        "recesi",
+        "repunt"
       ],
       "facts": [],
       "id": "fac49d88291c",
       "summary": "Por orden de la Resoluci\u00f3n 327/2026, los jubilados cobrar\u00e1n con nuevo aumento en diciembre 2026: cu\u00e1nto paga ANSES"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "etapa",
-        "indepe",
-        "inicia",
-        "lucian",
-        "nakis",
-        "reserv"
+        "amos",
+        "conqui",
+        "desafi",
+        "herman",
+        "openai",
+        "street",
+        "wall"
       ],
       "facts": [],
       "id": "02b709bd23fa",
@@ -1847,19 +1842,14 @@
       "summary": "La OCDE recort\u00f3 la proyecci\u00f3n de crecimiento para Argentina: la econom\u00eda avanzar\u00eda apenas 0,8% en 2026"
     },
     {
-      "date": "2026-12-12",
+      "date": "2026-12-18",
       "topic": [
-        "convie",
-        "crema",
-        "elegir",
+        "alimen",
         "evitar",
-        "expert",
-        "protec",
-        "proteg",
-        "quemad",
-        "sol",
-        "solar",
-        "spray"
+        "gatos",
+        "intoxi",
+        "perros",
+        "proteg"
       ],
       "facts": [
         "muerte"
@@ -1882,15 +1872,20 @@
       "summary": "Muri\u00f3 el exministro de Ciencia y Tecnolog\u00eda Roberto Salvarezza a los 74 a\u00f1os"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "almagr",
-        "cine",
+        "abre",
+        "bolsa",
+        "centro",
         "comerc",
+        "conect",
+        "edific",
+        "empres",
         "histor",
-        "jubila",
-        "poemas",
-        "regala"
+        "innova",
+        "invers",
+        "rosari",
+        "tecnol"
       ],
       "facts": [],
       "id": "066296df2613",
@@ -1908,14 +1903,12 @@
       "summary": "La Corte Suprema de Brasil vota a favor de la ley que puede reducir la condena de Jair Bolsonaro"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
         "acuerd",
         "comerc",
-        "consti",
-        "corte",
-        "ecuado",
-        "pide"
+        "estado",
+        "senado"
       ],
       "facts": [],
       "id": "a6b88752d692",
@@ -1941,23 +1934,16 @@
       "summary": "La decepci\u00f3n de Franco Colapinto despu\u00e9s de haber terminado 11\u00b0 en el GP de Abu Dhabi: \u201cCreo que fue la peor largada del a\u00f1o\u201d"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-18",
       "topic": [
-        "1450",
-        "autos",
-        "circul",
-        "cordob",
-        "fin",
-        "mar",
-        "metros",
-        "montan",
-        "nivel",
-        "pasar",
-        "perfec",
-        "pueblo",
-        "rodead",
-        "semana",
-        "ubica"
+        "800",
+        "crecen",
+        "deuda",
+        "expect",
+        "perfor",
+        "puntos",
+        "rdeco",
+        "riesgo"
       ],
       "facts": [],
       "id": "5df6934058ce",
@@ -2010,19 +1996,15 @@
       "summary": "La Justicia intervino el gremio de los trabajadores rurales: apart\u00f3 a su jefe tras una investigaci\u00f3n por presunto desv\u00edo de fondos"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "apurar",
-        "casaro",
-        "crear",
-        "enero",
-        "evalua",
-        "habili",
+        "agrico",
+        "aprueb",
+        "congre",
+        "estado",
+        "import",
         "ley",
-        "malvin",
-        "room",
-        "sesion",
-        "situat"
+        "ocho"
       ],
       "facts": [],
       "id": "ea506946184c",
@@ -2049,16 +2031,17 @@
       "summary": "Entradas para la final del Torneo Clausura 2026 entre River y Rosario Central: cu\u00e1ndo salen y d\u00f3nde comprar"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-18",
       "topic": [
+        "aguas",
+        "balnea",
         "belgra",
-        "cinta",
-        "cubas",
-        "junior",
-        "lleva",
-        "paso",
-        "taller",
-        "versio",
+        "cordob",
+        "crista",
+        "enamor",
+        "genera",
+        "playas",
+        "pueblo",
         "villa"
       ],
       "facts": [],
@@ -2066,31 +2049,31 @@
       "summary": "Suprema Corte confirma un cambio que afecta a todos los bancos a partir de diciembre 2026: qu\u00e9 deber\u00e1n hacer cuando un cliente denuncie cargos desconocidos"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "capaci",
-        "corte",
-        "funcio",
-        "justic",
-        "minist",
-        "penal",
-        "polici",
-        "seguri"
+        "abuso",
+        "bolivi",
+        "expuls",
+        "juan",
+        "menore",
+        "san",
+        "sera"
       ],
       "facts": [],
       "id": "d8f85644683c",
       "summary": "Golpe comando en Ciudadela: se hicieron pasar por gendarmes y agentes de ARCA para robar una reconocida f\u00e1brica de sahumerios"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-18",
       "topic": [
-        "1400",
-        "cercan",
-        "encont",
-        "estudi",
-        "nostal",
+        "banda",
+        "carcel",
+        "cayo",
+        "drogas",
+        "ingres",
+        "mujer",
         "person",
-        "relaci",
+        "reclut",
         "vincul"
       ],
       "facts": [],
@@ -2098,29 +2081,42 @@
       "summary": "Javier Milei anticip\u00f3 una posible recompra de bonos: \"Desaparecer\u00eda el riesgo pa\u00eds\""
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-18",
       "topic": [
-        "agua",
-        "autori",
+        "abre",
+        "centra",
+        "contar",
         "cordob",
-        "ersep",
-        "locali",
-        "seis",
-        "servic"
+        "donde",
+        "gomeri",
+        "quinta",
+        "servic",
+        "sucurs",
+        "ubicad"
       ],
       "facts": [],
       "id": "9e2ffca5c232",
       "summary": "Juicio por YPF: el Gobierno espera una definici\u00f3n clave de la Corte de EE.UU. antes de fin de a\u00f1o"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
         "2027",
-        "barilo",
-        "cinco",
-        "cuesta",
-        "escapa",
-        "verano"
+        "amadeo",
+        "benjam",
+        "estela",
+        "gratui",
+        "johans",
+        "kevin",
+        "konex",
+        "natato",
+        "norte",
+        "parado",
+        "parque",
+        "pileta",
+        "polide",
+        "verano",
+        "visita"
       ],
       "facts": [
         "detenidos"
@@ -2129,30 +2125,34 @@
       "summary": "Mot\u00edn y tensi\u00f3n en un instituto de menores de Lomas de Zamora: intento de fuga, incendio y un fuerte operativo policial"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "2025",
-        "alcanz",
+        "1075",
+        "bezos",
+        "donaci",
         "eeuu",
-        "espera",
-        "otro",
+        "escrit",
+        "feedin",
+        "hizo",
+        "jeff",
+        "macken",
         "record",
-        "vida"
+        "scott"
       ],
       "facts": [],
       "id": "58e04f896798",
       "summary": "El oficialismo acelera en el Senado el acuerdo comercial con EEUU y busca aprobarlo antes de fin de a\u00f1o"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-18",
       "topic": [
-        "camara",
-        "contra",
-        "fallos",
+        "000",
+        "debera",
+        "empezo",
+        "estar",
         "indemn",
-        "labora",
-        "reducc",
-        "reform",
+        "panade",
+        "regist",
         "trabaj"
       ],
       "facts": [],
@@ -2160,35 +2160,39 @@
       "summary": "Suprema Corte anula reglas de Baja California Sur que exig\u00edan permiso estatal al turismo federal"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "1958",
-        "2024",
-        "cerrar",
-        "confit",
-        "famosa",
-        "fundad",
+        "celebr",
+        "costil",
+        "enero",
+        "entrad",
+        "fiesta",
+        "gratis",
+        "kilome",
         "mar",
-        "medial",
+        "musica",
+        "pintor",
         "plata",
-        "quebro",
-        "reabre",
-        "tuvo"
+        "pueblo",
+        "solo",
+        "vivo"
       ],
       "facts": [],
       "id": "b8208925e9a6",
       "summary": "Tres a\u00f1os de Javier Milei: el balance de la econom\u00eda real en diez claves"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-18",
       "topic": [
-        "aduana",
+        "alto",
+        "choque",
+        "defini",
         "intern",
-        "organi",
-        "preocu",
-        "presio",
-        "recaud",
-        "tensio"
+        "malvin",
+        "proxim",
+        "semana",
+        "tensio",
+        "voltaj"
       ],
       "facts": [
         "promulgo"
@@ -2197,21 +2201,13 @@
       "summary": "Gobierno de Javier Milei promulga reforma de la Carta Org\u00e1nica del Banco Central argentino"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "compar",
-        "desnud",
-        "direcc",
-        "escabr",
-        "hombre",
-        "imagen",
+        "federa",
         "juan",
-        "mujere",
-        "perfil",
-        "red",
-        "san",
-        "tienen",
-        "videos"
+        "juez",
+        "mendoc",
+        "san"
       ],
       "facts": [],
       "id": "4450b433dae8",
@@ -2364,20 +2360,14 @@
       "summary": "Javier Milei decidi\u00f3 reemplazar a Jorge Faurie como embajador argentino en Chile en medio de la tensi\u00f3n diplom\u00e1tica"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "aprend",
         "artifi",
-        "centro",
-        "datos",
-        "expert",
+        "hara",
+        "humano",
         "inteli",
-        "labora",
-        "mike",
-        "necesi",
-        "oficio",
-        "rowe",
-        "soldar"
+        "mejore",
+        "nos"
       ],
       "facts": [
         "aprobo"
@@ -2402,14 +2392,21 @@
       "summary": "El gobierno de Milei le neg\u00f3 el ingreso al pa\u00eds al l\u00edder del Partido Comunista espa\u00f1ol: el diputado viajaba a La Rioja para una reuni\u00f3n del Grupo de Puebla"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "bombon",
+        "apache",
+        "carlit",
+        "cena",
         "desped",
-        "juega",
-        "partic",
-        "riquel",
-        "sabe",
+        "eligio",
+        "emotiv",
+        "empezo",
+        "estrel",
+        "frase",
+        "gala",
+        "invita",
+        "obelis",
+        "sigue",
         "tevez"
       ],
       "facts": [
@@ -2421,16 +2418,17 @@
       "summary": "Venezuela conden\u00f3 al abogado argentino Germ\u00e1n Giuliani a 30 a\u00f1os de prisi\u00f3n con cargos de narcotr\u00e1fico y terrorismo"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
+        "amigo",
+        "autor",
         "chile",
         "elegid",
         "embaja",
-        "estado",
-        "falcon",
-        "golpe",
-        "poso",
-        "verde"
+        "empres",
+        "foto",
+        "kast",
+        "religi"
       ],
       "facts": [
         "echo"
@@ -2470,21 +2468,16 @@
       "summary": "Expresidentes y legisladores de la regi\u00f3n le piden a la ONU que se pronuncie por los derechos pol\u00edticos de Cristina Kirchner"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "auto",
+        "atenci",
+        "bloque",
+        "cordob",
         "deuda",
-        "dieron",
-        "fossar",
-        "juan",
-        "maneja",
-        "pago",
-        "parte",
-        "pedir",
+        "mantie",
+        "osfa",
         "presta",
-        "suegro",
-        "tenia",
-        "vehicu"
+        "psicol"
       ],
       "facts": [
         "gano"
@@ -2493,77 +2486,83 @@
       "summary": "Luciano Nakis gan\u00f3 las elecciones en Independiente y es el nuevo presidente"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "ahorra",
-        "econom",
-        "fluvia",
-        "ley",
-        "podria",
-        "reacti",
-        "region",
-        "s355",
-        "sale",
-        "traspo"
+        "afecta",
+        "bonifi",
+        "corte",
+        "edelap",
+        "obliga",
+        "plante",
+        "provin",
+        "rechaz",
+        "tolosa",
+        "usuari"
       ],
       "facts": [],
       "id": "8543624fef4b",
       "summary": "Un exfuncionario del FMI advierte que 2027 ser\u00e1 un a\u00f1o complejo para la econom\u00eda argentina"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-18",
       "topic": [
-        "avione",
-        "durant",
-        "error",
-        "estrel",
-        "exhibi",
-        "mio",
-        "piloto",
-        "santa",
-        "teresi"
+        "bancos",
+        "cgt",
+        "funcio",
+        "lunes",
+        "paro",
+        "sucurs",
+        "suman"
       ],
       "facts": [],
       "id": "bb0df0f1fe1e",
       "summary": "Un avi\u00f3n acrob\u00e1tico se estrell\u00f3 y se incendi\u00f3 durante un festival en Santa Teresita"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
         "2027",
-        "adios",
-        "angel",
-        "angeli",
-        "brito",
-        "cuatro",
+        "ciudad",
         "dejara",
-        "lam"
+        "elimin",
+        "estado",
+        "estar",
+        "estatu",
+        "febrer",
+        "proteg",
+        "tps"
       ],
       "facts": [],
       "id": "62c897c4d8fb",
       "summary": "Col\u00f3n no pudo con el arquero de Deportivo Madryn, empat\u00f3 1-1 y definir\u00e1 el ascenso a Primera en Chubut"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-18",
       "topic": [
+        "donald",
+        "fiesta",
         "g20",
-        "margen",
+        "intern",
         "miami",
-        "sobera"
+        "olvida",
+        "panora",
+        "trump"
       ],
       "facts": [],
       "id": "485e4caac778",
       "summary": "Guerras, aranceles y disputa tecnol\u00f3gica: el G20 llega a Miami con m\u00e1s diferencias que acuerdos"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-18",
       "topic": [
         "2001",
-        "activi",
-        "actos",
-        "diciem",
+        "ajuste",
+        "estall",
+        "habra",
+        "homena",
+        "marcha",
         "repres",
-        "rosari"
+        "victim"
       ],
       "facts": [],
       "id": "48b02861ea6a",
@@ -2608,17 +2607,16 @@
       "summary": "El Gobierno argentino declar\u00f3 organizaciones terroristas a un c\u00e1rtel mexicano y a una banda criminal con presencia en EE.UU. y Centroam\u00e9rica"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
         "000",
-        "adicci",
+        "adicti",
+        "diseno",
         "europa",
-        "foment",
         "impone",
-        "maquin",
         "multa",
-        "tiktok",
-        "tragam"
+        "record",
+        "tiktok"
       ],
       "facts": [
         "firmaron",
@@ -2672,35 +2670,35 @@
       "summary": "Caputo se re\u00fane con Bessent en el G20 y busca un gui\u00f1o financiero de EE.UU."
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-18",
       "topic": [
-        "accede",
-        "ciudad",
-        "gratis",
-        "jubila",
+        "activi",
+        "claudi",
+        "figura",
+        "guerri",
+        "leila",
         "librer",
-        "libros",
-        "noche"
+        "noche",
+        "pineir",
+        "sacher",
+        "vuelve"
       ],
       "facts": [],
       "id": "e9b1cbf02231",
       "summary": "La econom\u00eda argentina frente a 2027: el mercado proyecta estabilidad, pero todav\u00eda no despeja la incertidumbre electoral"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "accide",
-        "andrea",
-        "automo",
-        "choco",
+        "acera",
+        "centim",
         "conduc",
-        "encuen",
-        "hospit",
-        "persig",
-        "rincon",
-        "sufrio",
-        "termin",
-        "transi"
+        "estaci",
+        "multar",
+        "orden",
+        "reglam",
+        "transi",
+        "veracr"
       ],
       "facts": [
         "promulgo"
@@ -2709,16 +2707,17 @@
       "summary": "Se promulg\u00f3 la ley que permite desalojos expr\u00e9s de inquilinos y okupas"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
+        "bendic",
         "bessen",
-        "confes",
-        "fuego",
-        "groenl",
-        "planes",
+        "city",
+        "dice",
+        "fmi",
+        "guino",
+        "mesas",
         "scott",
-        "tierra",
-        "trump"
+        "suspic"
       ],
       "facts": [],
       "id": "1794ff9e2063",
@@ -2760,19 +2759,20 @@
       "summary": "El FMI aprob\u00f3 la tercera revisi\u00f3n del acuerdo y habilit\u00f3 un desembolso de US$ 900 millones a la Argentina"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "alta",
-        "antoni",
-        "estar",
-        "hijo",
-        "intern",
-        "luego",
-        "luis",
-        "medica",
-        "recibi",
-        "tres",
-        "ventur"
+        "campan",
+        "celebr",
+        "jose",
+        "juan",
+        "mafald",
+        "martin",
+        "oscar",
+        "porten",
+        "regres",
+        "sera",
+        "serie",
+        "teatro"
       ],
       "facts": [],
       "id": "84b78d940a31",
@@ -2808,22 +2808,38 @@
       "summary": "Casaci\u00f3n orden\u00f3 quitarle la tobillera electr\u00f3nica a Cristina Kirchner y levant\u00f3 las restricciones a las visitas"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
-        "causa",
-        "fiscal",
-        "libra"
+        "caso",
+        "chatgp",
+        "escond",
+        "justic",
+        "lugar",
+        "mejor",
+        "planea",
+        "revela",
+        "rihann",
+        "tesla",
+        "tirote"
       ],
       "facts": [],
       "id": "6ab83ce14735",
       "summary": "Causa $LIBRA: un fiscal pidi\u00f3 que intervenga la Corte Suprema"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
         "2027",
-        "presup",
-        "senado"
+        "analiz",
+        "corea",
+        "estado",
+        "jong",
+        "kim",
+        "retira",
+        "reunir",
+        "sur",
+        "tropas",
+        "trump"
       ],
       "facts": [
         "aprobo"
@@ -2832,13 +2848,21 @@
       "summary": "Uno por uno: c\u00f3mo votaron los senadores el Presupuesto 2027"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": [
         "bander",
         "britan",
+        "cuesti",
+        "destru",
         "diputa",
-        "reinou",
-        "rompio"
+        "distan",
+        "gesto",
+        "londre",
+        "malvin",
+        "menem",
+        "peroni",
+        "rompio",
+        "tomo"
       ],
       "facts": [],
       "id": "5d9f3209ecc0",
@@ -2856,6 +2880,51 @@
       ],
       "id": "d149a9413932",
       "summary": "Diputados aprob\u00f3 la Ley de Soberan\u00eda y le dio a Santiago Caputo una victoria en el Congreso"
+    },
+    {
+      "date": "2026-12-18",
+      "topic": [
+        "cristi",
+        "tobill"
+      ],
+      "facts": [
+        "aprobo",
+        "muerte"
+      ],
+      "id": "c0a766461cf0",
+      "summary": "Elisa Carri\u00f3, exdiputada nacional: \u201cMe parece bien que le saquen la tobillera a Cristina Kirchner\u201d"
+    },
+    {
+      "date": "2026-12-18",
+      "topic": [
+        "econom"
+      ],
+      "facts": [
+        "sanciono"
+      ],
+      "id": "c11bb89f3f1b",
+      "summary": "La causa contra Manuel Adorni cambia de fuero: la Justicia descart\u00f3 el enriquecimiento il\u00edcito y remiti\u00f3 la investigaci\u00f3n por una posible evasi\u00f3n fiscal"
+    },
+    {
+      "date": "2026-12-18",
+      "topic": [
+        "desemp",
+        "desocu"
+      ],
+      "facts": [],
+      "id": "54a1b62c1d03",
+      "summary": "Se dispar\u00f3 el desempleo al 8,3% y ya hay 1,2 millones de desocupados"
+    },
+    {
+      "date": "2026-12-18",
+      "topic": [
+        "explos",
+        "paquet",
+        "ypf"
+      ],
+      "facts": [],
+      "id": "d33064de97c5",
+      "summary": "YPF: desactivaron en el edificio de la empresa un paquete con explosivos dirigido a Horacio Mar\u00edn"
     }
   ]
 }
