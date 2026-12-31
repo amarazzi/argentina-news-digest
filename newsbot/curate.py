@@ -282,6 +282,11 @@ def merge(events: list[Event]) -> list[Event]:
             target = -1
             if len(words) >= MIN_TOPIC_STEMS:
                 for index, existing in enumerate(topics):
+                    # El piso vale para los dos lados: un grupo heterogéneo termina con
+                    # una sola raíz en común ("2027"), que está contenida en cualquier
+                    # titular que la nombre, y se traga medio día.
+                    if len(existing) < MIN_TOPIC_STEMS:
+                        continue
                     if overlap(words, existing) >= MERGE_THRESHOLD and shares_discriminants(
                         words, existing
                     ):

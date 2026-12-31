@@ -68,7 +68,8 @@ embeddings:**
    anunció" can't merge two unrelated stories) for the rest. **With fewer than 2 embedded articles it
    skips embeddings entirely** — no partial credit.
 2. `merge()` runs a second, fixed-point pass fusing *events* (not articles) that are the same story told
-   with different vocabulary, via containment overlap (not Jaccard) on each event's `topic()`.
+   with different vocabulary, via containment overlap (not Jaccard) on each event's `topic()`. Both sides
+   need `MIN_TOPIC_STEMS`: a one-stem topic is contained in anything that mentions it.
 3. `drop_junk`/`drop_previews` strip individual articles (not whole events) matching noise/routine/
    service/preview-announcement classifiers, each with a "hard news" escape hatch so e.g. a real surge
    in a routine weather report still gets through.
@@ -90,9 +91,11 @@ degrades silently to the word-based clustering path in curate.py; it never block
 covered this topic" (Jaccard on `topic()` stems) — `is_repeat()` also checks whether today's event
 introduces a fact-verb (murió, detuvieron, aprobó, …) not present in any matching prior entry. A
 developing story ("internaron a X" → "murió X") shares almost no vocabulary day-to-day but *does*
-introduce a new fact-verb, so it's let through instead of suppressed. `refresh()` replaces a repeated
-topic's vocabulary with today's (not a union), so a story doesn't accumulate stems over a week until it
-starts colliding with unrelated news.
+introduce a new fact-verb, so it's let through instead of suppressed. Entries are
+immutable: they keep the topic of what was sent and expire after 7 days. (They used to be rewritten with
+each repeat's vocabulary; within days they drifted to unrelated topics and never expired.) Entries with a
+single stem ("2027") are ignored when matching. When adding verbs to `FACTS`, mind nouns that normalize to
+the same word ("el fallo" / "falló"). `tools/rebuild_history.py` rebuilds the file from the `runs` branch.
 
 **judge.py** (optional; off by default — `NEWSBOT_JUDGE=1` or `--judge`) is architected so the LLM only
 *classifies* (category/scope/importance 1–10/relation-to-history) and plain code decides admission

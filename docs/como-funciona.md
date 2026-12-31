@@ -108,6 +108,9 @@ contó no vuelve a entrar.
 - **Desarrollo**: si ayer entró la internación y hoy la persona murió, eso es un hecho nuevo.
   Entra.
 
+El recuerdo queda con el tema de lo que se envió y vence a los 7 días: las repeticiones no lo
+modifican ni lo renuevan.
+
 Se resuelve mirando si el hecho de hoy trae un verbo de hecho consumado ("murió", "detuvieron",
 "renunció", "condenaron") que no estuviera en lo ya enviado.
 
@@ -144,7 +147,8 @@ Si algo no está, se pide ese bloque de nuevo. Si el modelo insiste, se publica 
 del medio en vez de la versión redactada.
 
 **Detalle:** el chequeo es tolerante donde tiene que serlo. `1,7%` y `1.7 %` son el mismo dato, y
-que el modelo complete "Milei" como "Javier Milei" no es inventar. Sin esas tolerancias marcaba
+que el modelo complete "Milei" como "Javier Milei" o escriba "Estados Unidos" donde el titular
+dice "EE.UU." no es inventar. Sin esas tolerancias marcaba
 como inventadas palabras como "Balacera" por empezar una oración en mayúscula.
 
 ---

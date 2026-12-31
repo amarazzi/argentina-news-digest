@@ -24,6 +24,14 @@ CAPITALIZED = re.compile(WORD)
 RUN = re.compile(rf"{WORD}(?:[ ]+(?:de|del|la|y)?[ ]*{WORD})*")
 LEADING_NUMBER = re.compile(r"^\s*\d+\.\s*")
 MIN_NAME = 4
+# La misma entidad con sigla o con todas las letras: "EE.UU." en el titular respalda
+# "Estados Unidos" en el resumen, y al revés. Sólo equivalencias exactas, ya sin tildes.
+ALIASES = (
+    (re.compile(r"\bee\.? ?uu\b|\beeuu\b|\bestados unidos\b"), "estados unidos eeuu"),
+    (re.compile(r"\bfmi\b|\bfondo monetario internacional\b"), "fondo monetario internacional fmi"),
+    (re.compile(r"\bonu\b|\bnaciones unidas\b"), "naciones unidas onu"),
+    (re.compile(r"\bue\b|\bunion europea\b"), "union europea ue"),
+)
 
 # Mayúsculas que sólo indican principio de oración: no son nombres de nada.
 COMMON = {
@@ -64,6 +72,11 @@ def fold(word: str) -> str:
     """Sin tildes y en minúscula: el modelo escribe 'Milei' y el titular 'MILEI'."""
     plain = unicodedata.normalize("NFD", word)
     return "".join(char for char in plain if unicodedata.category(char) != "Mn").lower()
+
+
+def with_aliases(reference: str) -> str:
+    """Suma la otra forma de escribir cada entidad que ya aparece en el material."""
+    return " ".join([reference, *(both for form, both in ALIASES if form.search(reference))])
 
 
 def plain_text(html: str) -> str:
@@ -117,7 +130,7 @@ def unsupported(block: str, source: str) -> tuple[list[str], list[str]]:
     """
     text = LEADING_NUMBER.sub("", plain_text(block).strip())
     text = "\n".join(line.strip() for line in text.splitlines())
-    reference = fold(source)
+    reference = with_aliases(fold(source))
     known = digits(source)
     figures = sorted(number for number in digits(text) if number not in known)
     invented = [

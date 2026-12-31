@@ -37,7 +37,14 @@ FACTS = re.compile(
     r"\b(murio|muerte|fallecio|falleci\w*|detuvieron|detenid\w*|renuncio|renuncia|"
     r"aprobo|aprobaron|sanciono|sancionaron|veto|vetaron|promulgo|condenaron|condeno|"
     r"absolvieron|absolvio|proceso|procesaron|imputaron|allanaron|destituyo|destituyeron|"
-    r"echo|despidio|gano|perdio|firmaron|firmo|lanzo|asumio)\b"
+    r"echo|despidio|gano|perdio|firmaron|firmo|lanzo|asumio|"
+    # Decisiones judiciales: sin estas, "la Corte falló contra X" quedaba tapado por el
+    # dictamen de la semana anterior en la misma causa.
+    # Sólo el verbo: "que no revise el fallo que anuló la condena" no trae nada nuevo.
+    r"(?<!\bel )(?<!\bun )(?<!\bdel )(?<!\bal )(?<!\beste )(?<!\bese )"
+    r"fallo (?:en )?(?:contra|a favor)|"
+    r"fallaron|sentencio|inhibio|inhibieron|prohibio|prohibieron|revoco|(?<!\bque )anulo|"
+    r"suspendio|suspendieron)\b"
 )
 
 
@@ -88,14 +95,14 @@ class Memory:
         found = []
         for index, entry in enumerate(self.entries):
             seen = entry.topic
+            # Un recuerdo de una sola raíz ("2027", "cuba") está contenido en cualquier
+            # titular que la nombre: taparía el tema entero durante una semana.
+            if len(seen) < MIN_STORY_STEMS:
+                continue
             jaccard = len(words) >= MIN_TOPIC_STEMS and similarity(words, seen) >= REPEAT_THRESHOLD
             if jaccard or same_topic(words, seen):
                 found.append(index)
         return found
-
-    def _match(self, words: set[str]) -> int:
-        found = self._matches(words)
-        return found[0] if found else -1
 
     def is_repeat(self, event: Event) -> bool:
         """La misma historia vuelve a entrar si hoy trae un hecho que no se contó nunca.
@@ -108,20 +115,6 @@ class Memory:
             return False
         told = set().union(*(self.entries[i].facts for i in found))
         return not (facts(event) - told)
-
-    def refresh(self, event: Event, today: date) -> None:
-        """Un hecho que sigue dando notas mantiene vivo el recuerdo con el vocabulario de
-        hoy: si no, la misma historia vuelve a entrar cuando los titulares cambian de palabras.
-
-        Guarda el tema de hoy y no la unión con el viejo: acumular una semana de raíces
-        arma un tema gigante que después se parece a cualquier noticia nueva.
-        """
-        words = topic(event)
-        index = self._match(words)
-        if index >= 0:
-            old = self.entries[index]
-            known = old.facts | facts(event)
-            self.entries[index] = Entry(today.isoformat(), words, known, old.id, old.summary)
 
     def remember(
         self, events: list[Event], today: date, summaries: dict[str, str] | None = None
@@ -174,12 +167,14 @@ def facts(event: Event) -> set[str]:
     return found
 
 
-def drop_repeats(events: list[Event], memory: Memory, today: date) -> list[Event]:
+def drop_repeats(events: list[Event], memory: Memory) -> list[Event]:
+    # El recuerdo no se toca: queda con el tema de lo que se envió y vence a la semana.
+    # Cuando cada repetición lo reescribía con las palabras del día, a los pocos saltos
+    # hablaba de otra cosa y, como también renovaba la fecha, no vencía nunca.
     fresh = []
     for event in events:
         if memory.is_repeat(event):
             log.info("ya enviado en días previos, lo salteo: %s", event.title)
-            memory.refresh(event, today)
             continue
         fresh.append(event)
     return fresh

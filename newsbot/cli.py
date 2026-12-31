@@ -44,7 +44,7 @@ def curate_run(
     vectors: dict[str, list[float]] | None = None,
 ) -> Run:
     ranked = rank(articles, vectors)
-    fresh = drop_repeats(ranked, memory, window.reference_date)
+    fresh = drop_repeats(ranked, memory)
     verdicts = judged(fresh, memory, window, settings)
     if verdicts:
         events = judging.select(fresh, verdicts, settings.max_events)

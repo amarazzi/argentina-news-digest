@@ -6,11 +6,12 @@ from newsbot.curate import (
     curate,
     is_preview,
     is_routine,
+    merge,
     rank,
     same_topic,
     select,
 )
-from newsbot.models import Article
+from newsbot.models import Article, Event
 from newsbot.text import keywords, similarity
 
 WHEN = datetime(2026, 9, 8, 10, 0, tzinfo=TIMEZONE)
@@ -437,3 +438,20 @@ def test_el_anticipo_se_cae_del_hecho_que_ya_ocurrio():
 
     assert not is_preview(events[0].lead.title)
     assert all(not is_preview(a.title) for a in events[0].articles)
+
+
+def test_un_grupo_con_una_sola_raiz_en_comun_no_absorbe_otras_noticias():
+    """El 30/12 un grupo cuyo único tema era "2027" juntó 77 notas de deuda, autos y fútbol."""
+    bolsa = Event(
+        title="bolsa",
+        articles=[
+            article("Feriados 2027: el calendario completo", "A"),
+            article("River proyecta inversiones para 2027", "B"),
+            article("Rata Blanca toca en Flores en 2027", "C"),
+        ],
+    )
+    deuda = Event(
+        title="deuda",
+        articles=[article("Caputo enfrentará vencimientos de deuda en pesos en 2027", "D")],
+    )
+    assert [len(e.articles) for e in merge([bolsa, deuda])] == [3, 1]

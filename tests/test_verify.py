@@ -118,3 +118,19 @@ def test_el_titular_del_bloque_no_encadena_con_el_texto():
     _, invented = unsupported("<b>1. Acuerdo</b>\nHubo acuerdo con el FMI.", fuentes)
 
     assert invented == []
+
+
+def test_la_sigla_del_titular_respalda_el_nombre_completo():
+    """Los titulares escriben 'EE.UU.' y el modelo 'Estados Unidos': no es un invento."""
+    for sigla in ("EE.UU.", "EE. UU.", "EEUU"):
+        fuentes = fuente(article(f"Díaz-Canel criticó a Milei por apoyar a {sigla}"))
+        assert unsupported("<b>1. Cuba</b> Criticó el apoyo a Estados Unidos.", fuentes) == ([], [])
+    fuentes = fuente(article("El FMI aprobó la revisión"))
+    texto = "<b>1. Deuda</b> Lo aprobó el Fondo Monetario Internacional."
+    assert unsupported(texto, fuentes) == ([], [])
+
+
+def test_una_entidad_que_no_esta_en_ninguna_forma_se_marca():
+    fuentes = fuente(article("Díaz-Canel criticó a Milei"))
+    _, invented = unsupported("<b>1. Cuba</b> Criticó el apoyo a Estados Unidos.", fuentes)
+    assert invented == ["estados unidos"]
