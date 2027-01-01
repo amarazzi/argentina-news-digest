@@ -1,94 +1,6 @@
 {
   "events": [
     {
-      "date": "2026-12-24",
-      "topic": [
-        "navida"
-      ],
-      "facts": [
-        "muerte",
-        "murio"
-      ],
-      "id": "bb2467820d9f",
-      "summary": "Javier Milei pasar\u00e1 la Navidad en Olivos y sin agenda oficial"
-    },
-    {
-      "date": "2026-12-24",
-      "topic": [
-        "332",
-        "fmi",
-        "pago"
-      ],
-      "facts": [],
-      "id": "39d2950b18e1",
-      "summary": "El Gobierno pag\u00f3 USD 332 millones al FMI en Navidad y enfrenta vencimientos por m\u00e1s de USD 28.000 millones en 2027"
-    },
-    {
-      "date": "2026-12-24",
-      "topic": [
-        "cancil",
-        "israel",
-        "malvin",
-        "reclam",
-        "reiter",
-        "sobera"
-      ],
-      "facts": [],
-      "id": "a4d00159ab02",
-      "summary": "El Gobierno habl\u00f3 con el nuevo canciller de Israel y le reiter\u00f3 el reclamo argentino de soberan\u00eda sobre las Islas Malvinas"
-    },
-    {
-      "date": "2026-12-24",
-      "topic": [
-        "fausti",
-        "olimpi",
-        "oro",
-        "premio"
-      ],
-      "facts": [
-        "gano"
-      ],
-      "id": "9d4c29bdf644",
-      "summary": "Faustino Oro tras la pol\u00e9mica en los Premios Olimpia: \"Quiz\u00e1s alg\u00fan d\u00eda pueda escuchar el aplauso que qued\u00f3 en silencio\""
-    },
-    {
-      "date": "2026-12-24",
-      "topic": [
-        "diciem"
-      ],
-      "facts": [
-        "firmo"
-      ],
-      "id": "77c7cb62c9b4",
-      "summary": "El Paso tuvo una jornada de fr\u00edo intenso y sensaci\u00f3n t\u00e9rmica baja durante este jueves 24 de diciembre"
-    },
-    {
-      "date": "2026-12-24",
-      "topic": [
-        "admiti",
-        "javier",
-        "libra"
-      ],
-      "facts": [],
-      "id": "0522ca4cc059",
-      "summary": "Caso $LIBRA: piden investigar a Javier Milei por admitir su compromiso con Davis y Novelli para publicar el posteo de la criptomoneda"
-    },
-    {
-      "date": "2026-12-24",
-      "topic": [
-        "alcoho",
-        "ambula",
-        "atrope",
-        "boxead",
-        "brasil",
-        "mato",
-        "vended"
-      ],
-      "facts": [],
-      "id": "a8305259164a",
-      "summary": "Impactante video: un boxeador argentino manejaba alcoholizado por la costa de Brasil, atropell\u00f3 a un vendedor ambulante y lo mat\u00f3"
-    },
-    {
       "date": "2026-12-25",
       "topic": [
         "navida"
@@ -412,6 +324,99 @@
       ],
       "id": "3ec41e46440e",
       "summary": "La UE duda del pasaporte dorado y Caputo aclara que se podr\u00e1 seguir viajando sin visa"
+    },
+    {
+      "date": "2026-12-31",
+      "topic": [
+        "bloque",
+        "cibera",
+        "credit",
+        "prisma",
+        "tarjet"
+      ],
+      "facts": [],
+      "id": "2ddef87487fa",
+      "summary": "Un ciberataque a Prisma oblig\u00f3 a bloquear miles de tarjetas de cr\u00e9dito Visa, Mastercard y American Express en la Argentina"
+    },
+    {
+      "date": "2026-12-31",
+      "topic": [
+        "2027",
+        "enero",
+        "gas"
+      ],
+      "facts": [],
+      "id": "373f7a813515",
+      "summary": "Uno por uno, todos los aumentos que llegan en enero de 2027"
+    },
+    {
+      "date": "2026-12-31",
+      "topic": [
+        "2027",
+        "javier",
+        "olivos"
+      ],
+      "facts": [
+        "despidio"
+      ],
+      "id": "431519809c8f",
+      "summary": "Javier Milei no se toma vacaciones: festeja a\u00f1o nuevo en Olivos y ya piensa en 2027"
+    },
+    {
+      "date": "2026-12-31",
+      "topic": [
+        "autos",
+        "chinos",
+        "prohib",
+        "trump"
+      ],
+      "facts": [
+        "firmo",
+        "prohibio",
+        "promulgo"
+      ],
+      "id": "1d4c1ebf21ab",
+      "summary": "Trump proh\u00edbe el ingreso de autos chinos en Estados Unidos por al menos 15 a\u00f1os"
+    },
+    {
+      "date": "2026-12-31",
+      "topic": [
+        "2027",
+        "mundo"
+      ],
+      "facts": [],
+      "id": "3ed036b9576a",
+      "summary": "A\u00f1o Nuevo 2027: as\u00ed se celebr\u00f3 en el mundo, de Ocean\u00eda a Asia y Medio Oriente"
+    },
+    {
+      "date": "2026-12-31",
+      "topic": [
+        "camara",
+        "freno",
+        "interv",
+        "trabaj",
+        "uatre"
+      ],
+      "facts": [
+        "suspendio"
+      ],
+      "id": "6bdab05c1d57",
+      "summary": "La C\u00e1mara del Trabajo fren\u00f3 la intervenci\u00f3n judicial de la UATRE y favoreci\u00f3 al sector de Voytenco"
+    },
+    {
+      "date": "2026-12-31",
+      "topic": [
+        "alianz",
+        "eisenk",
+        "estrat",
+        "gadi",
+        "israel",
+        "minist",
+        "ratifi"
+      ],
+      "facts": [],
+      "id": "c1283abfef2e",
+      "summary": "Javier Milei habl\u00f3 con Gadi Eisenkot, el nuevo premier israel\u00ed: ratific\u00f3 alianza estrat\u00e9gica y reclamo por Malvinas"
     }
   ]
 }
