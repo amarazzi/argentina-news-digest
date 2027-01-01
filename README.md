@@ -135,6 +135,11 @@ devuelve algo que no es JSON o se saltea un grupo, se reintenta una vez y despu�
 igual con el curador determinístico; la corrida queda registrada como corrida sin juez.
 `--judge --dry-run -v` imprime la tabla con lo que dijo de cada grupo.
 
+Para medirlo sobre días ya vividos, sin enviar nada, está el workflow manual "prueba del juez
+editorial" (`tools/judge_trial.py`): corre cada día con el curador y con el juez, cada uno con su
+propia memoria, y deja un informe con lo que eligió cada uno y por qué. Gasta una llamada a Gemini
+por día probado, de la misma cuota que usa el digest.
+
 ## Tests
 
 ```bash

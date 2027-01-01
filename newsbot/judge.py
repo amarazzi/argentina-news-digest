@@ -33,7 +33,7 @@ JUDGE_LIMIT = 25
 MAX_TITLES = 5
 MAX_SUMMARY = 200
 # Los envíos de la última semana, para que distinga un desarrollo de una repetición.
-MAX_SENT = 40
+MAX_SENT = 40  # los más nuevos: el historial viene del más viejo al más reciente
 
 CATEGORIES = (
     "politica",
@@ -176,7 +176,7 @@ class Sent:
 def render_sent(sent: list[Sent]) -> str:
     if not sent:
         return "(nada: es el primer envío)"
-    return "\n".join(f"- {item.id} ({item.day}): {item.summary}" for item in sent[:MAX_SENT])
+    return "\n".join(f"- {item.id} ({item.day}): {item.summary}" for item in sent[-MAX_SENT:])
 
 
 def render_groups(events: list[Event], independent: dict[str, int]) -> str:
