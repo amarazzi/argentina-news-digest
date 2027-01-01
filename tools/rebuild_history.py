@@ -15,23 +15,6 @@ from pathlib import Path
 
 from newsbot import record
 from newsbot.memory import RETENTION_DAYS, Memory
-from newsbot.models import Event
-
-
-def sent_events(data: dict) -> list[Event]:
-    by_title = {}
-    for article in record.articles_of(data):
-        by_title.setdefault(article.title, article)
-    ranking = {e["id"]: e for e in data["ranking"]}
-    events = []
-    for event_id in data["elegidos"]:
-        titles = ranking.get(event_id, {}).get("titulares", [])
-        articles = [by_title[t] for t in titles if t in by_title]
-        if articles:
-            event = Event(title="", articles=articles)
-            event.title = event.lead.title
-            events.append(event)
-    return events
 
 
 def rebuild(paths: list[Path], today: date, destination: Path | None = None) -> Memory:
@@ -41,7 +24,7 @@ def rebuild(paths: list[Path], today: date, destination: Path | None = None) -> 
     for path in sorted(paths):
         day = path.name.removesuffix(".json.gz")
         if first < day <= today.isoformat():
-            memory.remember(sent_events(record.load(path)), date.fromisoformat(day))
+            memory.remember(record.sent_events(record.load(path)), date.fromisoformat(day))
     return memory
 
 

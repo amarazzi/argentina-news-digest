@@ -168,3 +168,20 @@ def articles_of(data: dict) -> list[Article]:
 def vectors_of(data: dict) -> dict[str, list[float]]:
     """Las corridas anteriores a la versión 2 no los tienen: ahí se agrupa por palabras."""
     return data.get("vectores") or {}
+
+
+def sent_events(data: dict) -> list[Event]:
+    """Los hechos que se enviaron ese día, rearmados desde el registro."""
+    by_title = {}
+    for article in articles_of(data):
+        by_title.setdefault(article.title, article)
+    ranking = {e["id"]: e for e in data["ranking"]}
+    events = []
+    for chosen in data["elegidos"]:
+        titles = ranking.get(chosen, {}).get("titulares", [])
+        articles = [by_title[t] for t in titles if t in by_title]
+        if articles:
+            event = Event(title="", articles=articles)
+            event.title = event.lead.title
+            events.append(event)
+    return events

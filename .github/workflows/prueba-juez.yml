@@ -1,0 +1,45 @@
+name: prueba del juez editorial
+
+# A mano y sin enviar nada: no recibe los secrets de Telegram ni escribe en el repo. Usa la
+# misma cuota diaria de Gemini que el digest, así que conviene correrla después del envío
+# (la cuota se renueva a la medianoche del Pacífico, 05:00 en Argentina).
+on:
+  workflow_dispatch:
+    inputs:
+      desde:
+        description: "Primer día (AAAA-MM-DD)"
+        default: "2026-12-01"
+      hasta:
+        description: "Último día (AAAA-MM-DD)"
+        default: "2026-12-30"
+
+concurrency:
+  group: prueba-juez
+
+permissions:
+  contents: read
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: runs
+          path: registro
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install .
+      - run: python tools/judge_trial.py registro/runs --from "$DESDE" --to "$HASTA" --out prueba
+        env:
+          DESDE: ${{ inputs.desde }}
+          HASTA: ${{ inputs.hasta }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: prueba-juez
+          path: prueba/

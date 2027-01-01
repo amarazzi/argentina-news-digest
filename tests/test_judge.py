@@ -11,6 +11,7 @@ import pytest
 from newsbot import cli, judge, record
 from newsbot.config import LLM
 from newsbot.identity import event_id
+from newsbot.judge import MAX_SENT, Sent, render_sent
 from newsbot.llm import LLMError
 from newsbot.models import Article, Event
 
@@ -296,3 +297,10 @@ def test_si_el_juez_devuelve_json_invalido_el_digest_sale_igual(corrida, monkeyp
 def ids_from(prompt: str) -> list[str]:
     """Los ids que el prompt le pasó al juez, para contestarle a todos."""
     return [line.split("id: ")[1].split(" ")[0] for line in prompt.splitlines() if "- id: " in line]
+
+
+def test_si_hay_muchos_envios_se_queda_con_los_mas_nuevos():
+    sent = [Sent(id=f"id{n}", day="2026-12-01", summary="x") for n in range(MAX_SENT + 5)]
+    texto = render_sent(sent)
+    assert f"id{MAX_SENT + 4} " in texto
+    assert "id0 " not in texto
