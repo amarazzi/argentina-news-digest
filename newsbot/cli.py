@@ -52,7 +52,7 @@ def curate_run(
         events = select(fresh, settings.max_events)
     log.info("%d eventos seleccionados", len(events))
     return Run(
-        Digest(period=window.date_label, events=events),
+        Digest(period=window.date_label, events=events, edition=window.edition_label),
         articles,
         ranked,
         vectors or {},

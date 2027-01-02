@@ -1,7 +1,7 @@
 from dataclasses import replace
 from datetime import datetime
 
-from newsbot.config import LLM, TIMEZONE, Settings
+from newsbot.config import LLM, TIMEZONE, Settings, Window
 from newsbot.models import Article, Digest, Event
 from newsbot.telegram import split_message, visible_length
 from newsbot.write import (
@@ -413,3 +413,11 @@ def test_los_hechos_de_un_dia_conmemorativo_van_distinguidos_en_el_prompt():
     for article in event.articles:
         assert any(line == f"   * {article.source}: {article.title}" for line in titulares)
     assert "elegí el más importante y contá sólo ese" in PROMPT
+
+
+def test_el_encabezado_lleva_la_fecha_del_dia_en_que_se_envia():
+    """Las noticias del 31/12 salen el 1/1 a la mañana: el lector lo lee ese día."""
+    window = Window.day(date(2026, 12, 31))
+    edicion = Digest(period=window.date_label, events=digest().events, edition=window.edition_label)
+    assert fallback_message(edicion).startswith("<b>brief.ar del 01/01</b>")
+    assert edicion.period == "31/12"

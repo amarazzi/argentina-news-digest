@@ -122,5 +122,8 @@ class Event:
 
 @dataclass
 class Digest:
+    # Día de las noticias: es lo que se le dice al redactor.
     period: str
     events: list[Event]
+    # Fecha del encabezado, la del día en que se envía.
+    edition: str = ""

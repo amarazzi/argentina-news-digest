@@ -48,8 +48,14 @@ class Window:
 
     @property
     def date_label(self) -> str:
-        """Fecha del resumen para el encabezado, sin hora ni ventana."""
+        """Día que se resume, sin hora ni ventana."""
         return self.reference_date.strftime("%d/%m")
+
+    @property
+    def edition_label(self) -> str:
+        """Fecha del encabezado: el día en que se lee, no el que se resume. El resumen del
+        1/1 llega el 2/1 a la mañana y fechado "01/01" parecía viejo."""
+        return self.end.strftime("%d/%m")
 
     @property
     def label(self) -> str:

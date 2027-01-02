@@ -170,7 +170,7 @@ def plain_block(event: Event, number: int) -> str:
 
 
 def header(digest: Digest) -> str:
-    return f"<b>brief.ar del {escape(digest.period)}</b>"
+    return f"<b>brief.ar del {escape(digest.edition or digest.period)}</b>"
 
 
 def fallback_message(digest: Digest) -> str:

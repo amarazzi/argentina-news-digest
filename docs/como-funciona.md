@@ -155,7 +155,8 @@ como inventadas palabras como "Balacera" por empezar una oración en mayúscula.
 
 ## 9. Envío
 
-El mensaje sale por el bot de Telegram con el encabezado `brief.ar del DD/MM`. Si Telegram rechaza
+El mensaje sale por el bot de Telegram con el encabezado `brief.ar del DD/MM`, con la fecha del
+día en que se envía (las noticias son del día anterior). Si Telegram rechaza
 el HTML, se reenvía en texto plano en vez de perder el día. Si el brief salió con menos de 3
 noticias, te llega un aviso por el mismo chat: puede ser un día flojo de verdad o algo roto.
 
