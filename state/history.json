@@ -1,84 +1,6 @@
 {
   "events": [
     {
-      "date": "2026-12-25",
-      "topic": [
-        "navida"
-      ],
-      "facts": [
-        "detuvieron",
-        "lanzo",
-        "murio"
-      ],
-      "id": "170068127c7c",
-      "summary": "Guerra en Ucrania: Rusia lanz\u00f3 un poderoso ataque contra Kiev tras el alto al fuego por Navidad"
-    },
-    {
-      "date": "2026-12-25",
-      "topic": [
-        "acerca",
-        "final",
-        "inevit",
-        "inflac"
-      ],
-      "facts": [],
-      "id": "13e7922c83a5",
-      "summary": "Milei insisti\u00f3 en que la inflaci\u00f3n \"se acerca a su inevitable final\" y llam\u00f3 a sostener el rumbo: \"El esfuerzo que hicimos no puede ser en vano\""
-    },
-    {
-      "date": "2026-12-25",
-      "topic": [
-        "herido",
-        "muerto",
-        "punta"
-      ],
-      "facts": [
-        "detenidos"
-      ],
-      "id": "de3b39c3ab17",
-      "summary": "Horror en Punta del Este: una balacera en la rambla dej\u00f3 un muerto y dos heridos en pleno inicio de temporada"
-    },
-    {
-      "date": "2026-12-25",
-      "topic": [
-        "alvare",
-        "descom",
-        "intern",
-        "pity"
-      ],
-      "facts": [],
-      "id": "4ca7f6dc96b3",
-      "summary": "Pity \u00c1lvarez fue trasladado a un centro de alta complejidad tras sufrir una descompensaci\u00f3n"
-    },
-    {
-      "date": "2026-12-25",
-      "topic": [
-        "boleta",
-        "declar",
-        "incons",
-        "munici",
-        "tasas"
-      ],
-      "facts": [
-        "fallo contra"
-      ],
-      "id": "e1968bcf5b0e",
-      "summary": "Nuevo fallo judicial contra Naci\u00f3n reaviva la discusi\u00f3n sobre el cobro de tasas municipales"
-    },
-    {
-      "date": "2026-12-25",
-      "topic": [
-        "2026",
-        "2027",
-        "crecim",
-        "econom",
-        "estanc"
-      ],
-      "facts": [],
-      "id": "1c258f17b5f5",
-      "summary": "La econom\u00eda cerrar\u00e1 2026 estancada y seg\u00fan especialistas afronta un 2027 de crecimiento acotado"
-    },
-    {
       "date": "2026-12-26",
       "topic": [
         "evacua",
@@ -417,6 +339,91 @@
       "facts": [],
       "id": "c1283abfef2e",
       "summary": "Javier Milei habl\u00f3 con Gadi Eisenkot, el nuevo premier israel\u00ed: ratific\u00f3 alianza estrat\u00e9gica y reclamo por Malvinas"
+    },
+    {
+      "date": "2027-01-01",
+      "topic": [
+        "ataque",
+        "iran",
+        "medio",
+        "orient"
+      ],
+      "facts": [],
+      "id": "f91040384109",
+      "summary": "El Gobierno recomend\u00f3 evitar viajes a Medio Oriente y difundi\u00f3 tel\u00e9fonos de emergencia para los argentinos en la regi\u00f3n"
+    },
+    {
+      "date": "2027-01-01",
+      "topic": [
+        "estado",
+        "iran",
+        "israel"
+      ],
+      "facts": [
+        "suspendio"
+      ],
+      "id": "6eb2d672dae0",
+      "summary": "Estados Unidos e Israel bombardearon Teher\u00e1n y otras ciudades de Ir\u00e1n, que respondi\u00f3 con misiles"
+    },
+    {
+      "date": "2027-01-01",
+      "topic": [
+        "econom",
+        "elecci",
+        "ganar",
+        "plan",
+        "platit"
+      ],
+      "facts": [
+        "lanzo"
+      ],
+      "id": "b4707a1c17f0",
+      "summary": "Javier Milei prometi\u00f3 ganar las elecciones sin \"plan platita\" y afirm\u00f3 que la econom\u00eda puede crecer hasta 8% anual"
+    },
+    {
+      "date": "2027-01-01",
+      "topic": [
+        "donald",
+        "iran",
+        "trump"
+      ],
+      "facts": [
+        "lanzo"
+      ],
+      "id": "22bec84c1a6d",
+      "summary": "Donald Trump defendi\u00f3 la nueva ofensiva de EEUU e Israel contra Ir\u00e1n y los acus\u00f3 de impulsar el terrorismo"
+    },
+    {
+      "date": "2027-01-01",
+      "topic": [
+        "2027"
+      ],
+      "facts": [],
+      "id": "207609b8ff52",
+      "summary": "D\u00f3lar, inflaci\u00f3n, empleo y riesgo pa\u00eds: las cinco variables que marcar\u00e1n la econom\u00eda argentina en 2027"
+    },
+    {
+      "date": "2027-01-01",
+      "topic": [
+        "cortes",
+        "enero",
+        "feria",
+        "judici"
+      ],
+      "facts": [],
+      "id": "7e27d74b4bd2",
+      "summary": "Feria judicial: c\u00f3mo ser\u00e1n los turnos en la Corte Suprema y Casaci\u00f3n durante enero"
+    },
+    {
+      "date": "2027-01-01",
+      "topic": [
+        "ataque",
+        "castro",
+        "cuba"
+      ],
+      "facts": [],
+      "id": "81b38abad544",
+      "summary": "Seg\u00fan The Wall Street Journal, Estados Unidos prepara una segunda ronda de ataques contra Cuba"
     }
   ]
 }
