@@ -1,5 +1,5 @@
 from dataclasses import replace
-from datetime import datetime
+from datetime import date, datetime
 
 from newsbot.config import LLM, TIMEZONE, Settings, Window
 from newsbot.models import Article, Digest, Event

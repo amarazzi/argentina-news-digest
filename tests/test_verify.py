@@ -94,7 +94,8 @@ def test_los_acentos_y_las_mayusculas_no_alcanzan_para_marcar():
 
 def test_solo_mira_las_notas_que_vio_el_modelo():
     largo = event(*[article(f"Titular {i}", "") for i in range(6)])
-    assert "Titular 5" not in source_text(largo, 4)
+    texto = source_text(largo, 4)
+    assert sum(f"Titular {i}" in texto for i in range(6)) == 4
 
 
 def test_la_mayuscula_de_arranque_de_oracion_no_es_un_nombre():
